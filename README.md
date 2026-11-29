@@ -1,10 +1,9 @@
-- 👋 Hi, I’m @Ghadamgahi
-- 👀 I’m interested in Artificial Intelligence
-- 🌱 I’m currently learning image compression using AI
-- 💞️ I’m looking to collaborate on JPEG AI
-- 📫 How to reach me : smmgh@yahoo.com
+# Hi, I'm Mahdi Ghadamgahi 👋
 
-<!---
-Ghadamgahi/Ghadamgahi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+ML engineer (MSc Computer Science, Politecnico di Milano) working on computer vision: industrial anomaly detection,
+synthetic defect data and deploying models to edge hardware. More recently, generative AI pipelines for video
+production.
+
+- 📂 **Portfolio:** [ml-portfolio](https://github.com/Ghadamgahi/ml-portfolio), ten ML and computer vision projects, each with its own README
+- 🌐 **Website:** [ghadamgahi.github.io](https://ghadamgahi.github.io)
+- 💼 **LinkedIn:** [linkedin.com/in/ghadamgahi](https://linkedin.com/in/ghadamgahi)
